@@ -8,6 +8,9 @@ function Home() {
       nos dias bons e nos dias ruins.<br />
       voce é joia mais preciosa que tenho<br />
       minha amada, meu amor.<br />
+      <br />
+      <br />
+      
 
       No tumulto do mundo, teu <br />
       abraço é o oásis onde encontro<br />
